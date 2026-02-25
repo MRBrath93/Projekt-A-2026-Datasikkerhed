@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="da">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cover Songs - Login</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <main class="logincard">
+    <header>
+      <img src="/images/coverSongsLogo.png" alt="Logo" class="logo">
+    </header>
+
+    <div class="login">
+      <h1>Login</h1>
+  
+      <% if (error) { %>
+        <p class="error"><%= error %></p>
+      <% } %>
+  
+      <form method="POST" action="/login" autocomplete="off">
+        <label>
+          Brugernavn
+          <input name="username" required />
+        </label>
+  
+        <label>
+          Password
+          <input name="password" type="password" required />
+        </label>
+  
+        <button type="submit">Log ind</button>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

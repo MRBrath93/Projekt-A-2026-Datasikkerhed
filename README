@@ -1,0 +1,10 @@
+//Opret en.env - fil baseret på.env.example. Evt. brug eksemplet som .env fil”
+
+
+// Brugernes login oplysninger er:
+Brugernavn: OliMusic
+Kodeord: OliversKode
+
+Brugernavn: Love2Code
+Kodeord: LisesKode
+

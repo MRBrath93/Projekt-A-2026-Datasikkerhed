@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, Arial;
+    margin: 0;
+    color: black;
+    background: linear-gradient(to bottom, #e17810, #f0c040);
+}
+
+.profilemain {
+    display: grid;
+    grid-template-columns: 2fr .7fr;
+    gap: 1rem;
+    padding: 2rem;
+}
+
+h1,
+h2 {
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+h1 {
+    justify-content: center;
+}
+
+.card {
+    border: 1px solid #e17810;
+    background: rgba(233, 150, 25, 0.676);
+    color: #FFF;
+    border-radius: 12px;
+    grid-column: 2;
+    width: 100%;
+    padding: 1rem;
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin: 12px 0;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 6px;
+    border-radius: 1rem;
+    border: 1px solid #e17810;
+    background: #ca6c0f;
+}
+
+button {
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+.error {
+    color: #b00020;
+}
+
+.profile_image {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 20px;
+    object-position: top;
+}
+
+.task-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+.task.done span {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.task-form {
+    margin: 0;
+}
+
+.video-card video {
+    width: 100%;
+    height: 500px;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    border-radius: 16px;
+    background: #000;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.feed {
+    padding: 1rem;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.logo {
+    height: 50px;
+}
+
+header {
+    padding: 1rem 2.5rem;
+    background: rgb(20, 20, 20);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.profile_image.header {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 0;
+}
+
+.logincard {
+    height: 100vh;
+}
+
+.login {
+    max-width: 700px;
+    margin: 3rem auto;
+}
+
+button {
+    background: #e17810;
+    color: #fff;
+    border: none;
+    border-radius: 1rem;
+    transition: background 0.3s ease;
+}
