@@ -1,0 +1,58 @@
+[
+    {
+        "id": 1,
+        "username": "OliMusic",
+        "passwordHash": "$2b$10$p9h.ZJS0PMJkS7uj/1q68efWtImu/ls6wmrfarPxa5LAHIgianz6a",
+        "fullname": "Oliver Olsen",
+        "firstname": "Oliver",
+        "middelname": "",
+        "lastname": "Olsen",
+        "email": "oliver@example.com",
+        "bio": "Passioneret musikelsker og videokreatør. Jeg elsker at dele mine yndlingssange og videoer med verden.",
+        "image": "/images/users/profile_OliMusic.png",
+        "video_content": [
+            {
+                "title": "Love Yourself",
+                "url": "/video/love_yourself.mp4",
+                "thumbnail": "/images/video-thumbnails/love_yourself.png"
+            },
+            {
+                "title": "Party Rock Anthem",
+                "url": "/video/party_rock_anthem.mp4",
+                "thumbnail": "/images/video-thumbnails/party_rock_anthem.png"
+            },
+            {
+                "title": "I Want It That Way",
+                "url": "/video/want_it_that_way.mp4",
+                "thumbnail": "/images/video-thumbnails/want_it_that_way.png"
+            },
+            {
+                "title": "Bang Bang",
+                "url": "/video/bang_bang.mp4",
+                "thumbnail": "/images/video-thumbnails/bang_bang.png"
+            },
+            {
+                "title": "Dilemma",
+                "url": "/video/dilemma.mp4",
+                "thumbnail": "/images/video-thumbnails/dilemma.png"
+            },
+            {
+                "title": "Sorry",
+                "url": "/video/sorry.mp4",
+                "thumbnail": "/images/video-thumbnails/sorry.png"
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "username": "Love2Code",
+        "passwordHash": "$2b$10$c/ws1GJcY84lEThQv7SNferaD80UkvqaYgyE0NsVL3B4eH3Kbps4u",
+        "fullname": "Lise Laura-Marie Larsen",
+        "firstname": "Lise",
+        "middelname": "Laura-Marie",
+        "lastname": "Larsen",
+        "email": "lotte@example.com",
+        "bio": " Jeg elsker at skabe ny musik og dele den med verden. Når jeg ikke er i studiet, kan du finde mig på min kanal, hvor jeg deler mine yndlingssange og videoer.",
+        "image": "/images/users/profile_Love2Code.png"
+    }
+]
